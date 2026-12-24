@@ -15,7 +15,7 @@ setup(
     zip_safe=True,
     maintainer='furkan',
     maintainer_email='140101337+furkancetikli@users.noreply.github.com',
-    description='TODO: Package description',
+    description='Python node that drives the turtlesim turtle in a circle',
     license='MIT',
     extras_require={
         'test': [
